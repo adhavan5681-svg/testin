@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduSchool - Simple Testing Site</title>
+    <meta name="description" content="A simple educational website setup for domain testing.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">EduSchool Testing</div>
+        <nav>
+            <a href="#documents">Documents</a>
+            <a href="#quiz">Quiz</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>Welcome to EduSchool</h1>
+            <p>A simple testing domain setup for educational purposes.</p>
+        </section>
+
+        <section id="documents">
+            <h2>Course Documents</h2>
+            <div class="doc-card">
+                <h3>Introduction to Web Dev</h3>
+                <p>This document covers the basics of HTML, CSS, and JavaScript. Perfect for beginners.</p>
+                <button onclick="alert('Document download simulated!')">Download PDF</button>
+            </div>
+        </section>
+
+        <section id="quiz">
+            <h2>Quick Quiz</h2>
+            <div class="quiz-container">
+                <p id="question">1. What does HTML stand for?</p>
+                <div class="options">
+                    <button class="option-btn" onclick="checkAnswer(false, this)">High Text Markup Language</button>
+                    <button class="option-btn" onclick="checkAnswer(true, this)">HyperText Markup Language</button>
+                    <button class="option-btn" onclick="checkAnswer(false, this)">Hyperlinks and Text Markup Language</button>
+                </div>
+                <div id="result" class="result"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
